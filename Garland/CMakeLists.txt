@@ -1,23 +1,23 @@
-cmake_minimum_required(VERSION 3.12)
+cmake_minimum_required(VERSION 3.13)
 
-# Pull in PICO SDK (must be before project)
+# Pull in the Pico SDK. pico_sdk_import.cmake must be included before project().
 include(pico_sdk_import.cmake)
 
-project(blink C CXX ASM)
+project(garland C CXX ASM)
+
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_CXX_STANDARD 17)
 
-set(PICO_EXAMPLES_PATH ${PROJECT_SOURCE_DIR})
-
-# Initialize the SDK
 pico_sdk_init()
 
-add_executable(blink
-    blink.c
+add_executable(garland
+    garland.c
 )
 
-# Pull in our pico_stdlib which pulls in common
-target_link_libraries(blink pico_stdlib)
+target_link_libraries(garland pico_stdlib)
 
-# create map/bin/hex file etc.
-pico_add_extra_outputs(blink)
+pico_set_program_name(garland "garland")
+pico_set_program_description(garland "Raspberry Pi Pico garland controller")
+pico_set_program_version(garland "1.0")
+
+pico_add_extra_outputs(garland)

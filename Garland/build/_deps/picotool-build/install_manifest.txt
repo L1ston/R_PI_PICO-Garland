@@ -1,7 +1,0 @@
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/picotool
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/picotoolTargets.cmake
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/picotoolTargets-release.cmake
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/picotoolConfig.cmake
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/picotoolConfigVersion.cmake
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/enc_bootloader.elf
-/home/liston/Documents/Pico_Projects/Garland/build/_deps/picotool/enc_bootloader_mbedtls.elf
